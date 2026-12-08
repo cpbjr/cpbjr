@@ -18,7 +18,7 @@ Agent Builder and use this MCP.
 
 | Project | What it is |
 | --- | --- |
-| [omacal](https://github.com/cpbjr/omacal) | Fork: a native CalDAV calendar in Rust, Tauri, and Svelte, with a CLI an agent can drive |
+| [omacal](https://github.com/x3me/omacal) | Contributed the Location field autocomplete, merged as PR #125: recent-location history first, then Photon results behind an opt-in |
 | [turfsheet](https://github.com/cpbjr/turfsheet) | Turf management and scheduling for a golf course maintenance crew |
 | [schema-audit](https://github.com/cpbjr/schema-audit) | Local SEO lead generation: finds businesses, audits schema.org markup, generates corrected JSON-LD |
 | [catholic-readings-api](https://github.com/cpbjr/catholic-readings-api) | Free REST API for daily Mass readings, saints, and the liturgical calendar |
